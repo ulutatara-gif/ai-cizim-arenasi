@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ai-cizim-arenasi
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: IMAGE_PROVIDER
+        value: pollinations
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: TIKTOK_USERNAME
+        sync: false
+      - key: KV_URL
+        sync: false
+      - key: KV_TOKEN
+        sync: false
